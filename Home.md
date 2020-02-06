@@ -2,8 +2,8 @@
 > Welcome to the DAWG documentation 🤘
 
 # Quick Links
-Looking to start developing? Check out our getting started guide!  
+Looking to start developing? Check out our getting started guide 🗂️  
 [↳ Getting Started](./getting-started)
 
-Want to see what's in the pipeline? Check out our roadmap!  
+Want to see what's in the pipeline? Check out our roadmap 🏎️  
 [↳ Roadmap](../projects/4)
