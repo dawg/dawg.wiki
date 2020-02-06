@@ -19,6 +19,12 @@ Install the dependencies using the following command.
 npm i  # same as "npm install"
 ```
 
+
+Sometimes, you may need to run this as well!
+```
+npx electron-builder install-app-deps
+```
+
 ## Development
 Application development occurs in `Electron`. To start the `Electron` application in development mode, use this command.
 ```
