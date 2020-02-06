@@ -3,7 +3,7 @@
 
 # Quick Links
 Looking to start developing? Check out our getting started guide!  
-[↳ Getting Started](https://www.notion.so/Getting-Started-2d19c36fd6244cdb8ac796016f3c53d8)
+[↳ Getting Started](./getting-started)
 
 Want to see what's in the pipeline? Check out our roadmap!  
 [↳ Roadmap](../projects/4)
