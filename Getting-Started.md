@@ -1,4 +1,4 @@
-DAWG is a DAW built using Electron and the Web Audio API. The following guide will show you how to get DAWG running locally, point you in the direction of some of the key resources to understanding the structure of the application, and also link you to some other useful resources.
+DAWG is a DAW built using [Electron](https://www.electronjs.org/) and the [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API). The following guide will show you how to get DAWG running locally, point you in the direction of some of the key resources to understanding the structure of the application, and also link you to some other useful resources.
 
 ![DAWG Circa 2019](https://camo.githubusercontent.com/9799b5dc1c440b26b15bebc220954e121b90787d/68747470733a2f2f692e6962622e636f2f715252565277682f696d6167652e706e67)
 > A screenshot of DAWG circa 2019.
