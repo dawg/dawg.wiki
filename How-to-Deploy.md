@@ -17,3 +17,14 @@ Then, push the commits and tags:
 git push
 git push --tags
 ```
+
+# Tracis CI
+We use TravisCI for continuous integration and delivery. More specifically, it builds and stores artifacts to GitHub release section.
+
+### Current Travis Configuration File
+
+[dawg/vusic](https://github.com/dawg/vusic/blob/master/.travis.yml)
+
+### GitHub Releases Uploading
+
+[Travis CI Documentation](https://docs.travis-ci.com/user/deployment/releases/)
