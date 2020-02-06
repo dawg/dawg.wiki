@@ -1,3 +1,5 @@
+The original design was drafted in fall 2018 using Adobe XD.
+
 ![Full Application](https://i.ibb.co/bvp4VDK/web-1920-3.png)
 > The original design of the full application.
 
