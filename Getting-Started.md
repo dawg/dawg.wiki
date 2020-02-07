@@ -50,6 +50,7 @@ As mentioned in the building section, releases use `Travis CI`. More information
 
 # Required Reading
 Once you have your development environment running, It will be important to familiarize yourself with the structure of DAWG. The following is an incomplete list of the most important things to read.  
-[↳ Architecture](https://www.notion.so/Architecture-7f4c3d2d759948dc976faf157defc2de)  
-[↳ RFCs](https://www.notion.so/RFCs-86912d0268284482bca8083291416a41)  
-[↳ Development Lifecycle ](https://www.notion.so/Development-Lifecycle-744f6f61cb404ea69cb57de417a80baf)  
+[↳ Architecture](../architecture)  
+[↳ Tech](../tech)  
+[↳ RFCs](../rfcs)  
+[↳ Development Lifecycle ](../development-lifecycle)  
