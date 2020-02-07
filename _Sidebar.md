@@ -1,5 +1,6 @@
 [Home](./)  
 [Getting Started](./getting-started)  
+[Design](./design)  
 [Development Lifecycle](./development-lifecycle)  
 [How to Deploy](./how-to-deploy)  
 [Glossary](./glossary)  
