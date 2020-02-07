@@ -5,5 +5,8 @@
 Looking to start developing? Check out our getting started guide 🗂️  
 [↳ Getting Started](./getting-started)
 
+Want to see where it all began? Check out our original designs 🗂️  
+[↳ Design](./design)
+
 Want to see what's in the pipeline? Check out our roadmap 🏎️  
 [↳ Roadmap](../projects/4)
