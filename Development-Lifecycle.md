@@ -12,3 +12,6 @@ Include the Notion task link in your PR description.
 
 # 4. Submit for review
 Be sure to follow the template on GitHub and to assign a reviewer.
+
+- https://stackoverflow.com/questions/39591795/what-is-the-difference-relationship-between-github-projects-and-milestones
+- https://www.freecodecamp.org/news/using-github-native-features-for-a-mid-size-distributed-team-3acdfd0f027c/
