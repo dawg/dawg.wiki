@@ -50,7 +50,7 @@ As mentioned in the building section, releases use `Travis CI`. More information
 
 # Required Reading
 Once you have your development environment running, It will be important to familiarize yourself with the structure of DAWG. The following is an incomplete list of the most important things to read.  
-[↳ Architecture](../architecture)  
-[↳ Tech](../tech)  
-[↳ RFCs](../rfcs)  
-[↳ Development Lifecycle ](../development-lifecycle)  
+[↳ Architecture](./architecture)  
+[↳ Tech](./tech)  
+[↳ RFCs](./rfcs)  
+[↳ Development Lifecycle ](./development-lifecycle)  
