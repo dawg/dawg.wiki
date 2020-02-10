@@ -1,17 +1,16 @@
 For now, this will need to be done directly on master. Also, some of these things should be automated. Please feel free to improve.
 
-# 1. Set the versions
-Change all of the version references in `package.json` and `.travis.yml` to the new version. Make sure to change the paths in the `deploy` section of the `.travis.yml`. 
-
+### 1. Read about semver
 DAWG uses [semver](https://semver.org/) versioning.
+- Patch: Fixing an issue
 
-# 2. Tag your release
-Add and commit your changes and then tag your release:
+### 2. Set the versions
+Use the [npm-version](https://docs.npmjs.com/cli/version) command to bump the version in your `package.json`, make a commit with the new version number and a new tag (again with the same version number):
 ```
-git tag -a vX.X.X -m "YOUR MESSAGE HERE"
+npm version (patch|minor|major)
 ```
 
-# 3. Push your commits and tags
+### 3. Push your commits and tags
 Then, push the commits and tags:
 ```
 git push
