@@ -18,6 +18,9 @@ git push
 git push --tags
 ```
 
+# Inspiration
+https://hackernoon.com/a-branching-and-releasing-strategy-that-fits-github-flow-be1b6c48eca2
+
 # Tracis CI
 We use TravisCI for continuous integration and delivery. More specifically, it builds and stores artifacts to GitHub release section.
 
