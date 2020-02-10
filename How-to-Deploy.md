@@ -21,6 +21,20 @@ git push --tags
 # Inspiration
 https://hackernoon.com/a-branching-and-releasing-strategy-that-fits-github-flow-be1b6c48eca2
 
+# Other Info
+Change all of the version references in `package.json` and `.travis.yml` to the new version. Make sure to change the paths in the `deploy` section of the `.travis.yml`. Add and commit your changes and then tag your release:
+```
+git tag -a vX.X.X -m "YOUR MESSAGE HERE"
+```
+
+Then, push the commits and tags:
+```
+git push
+git push --tags
+```
+
+*For now, this will need to be done directly on master (I think).*
+
 # Tracis CI
 We use TravisCI for continuous integration and delivery. More specifically, it builds and stores artifacts to GitHub release section.
 
