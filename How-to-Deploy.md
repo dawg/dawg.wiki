@@ -15,6 +15,8 @@ Use the [npm-version](https://docs.npmjs.com/cli/version) command to bump the ve
 npm version (patch|minor|major)
 ```
 
+For more information on how to choose the correct semver version to update, see the [development lifecycle section](./development-lifecycle) of the Wiki.
+
 ### 2. Push your commits and tags
 Then, push the commits and tags:
 ```
