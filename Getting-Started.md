@@ -19,10 +19,9 @@ Install the dependencies using the following command.
 npm i  # same as "npm install"
 ```
 
-
-Sometimes, you may need to run this as well!
+Sometimes, you may run into module mismatch errors. If this happens, run the following command:
 ```
-npx electron-builder install-app-deps
+npm run install-app-deps
 ```
 
 ## Development
@@ -32,19 +31,19 @@ npm run serve
 ```
 
 ## Building
-The following command will build `DAWG` for your current operating system. It is not very easy to build cross-platform. As such, we use `Travis CI` to build for `Linux`, `MacOS`, and `Windows` at the same time. See the `.travis.yml` file for more information.
+The following command will build `DAWG` for your current operating system. It is not very easy to build cross-platform. As such, we use `GitHub Actions` to build for `Linux`, `MacOS`, and `Windows` at the same time. See the `.github/workflows/build.yml` file for more information.
 ```
 npm run build
 ```
 
 ## Testing
-Currently, there is a small unit suite available. These tests make use of [Vue Test Utils](https://vue-test-utils.vuejs.org/) and can be initiated using the following command.
+Currently, there is a small unit suite available. It uses Karma (test runner), Puppeteer (Headless Chrome), Mocha (test framework) and Chai (assertion library). Use the following command to initiate the test suite:
 ```
 npm run test:unit
 ```
 
 ## Releasing
-As mentioned in the building section, releases use `Travis CI`. More information about this process can be found in the following link:
+As mentioned in the building section, releases use `GitHub Actions`. More information about this process can be found in the following link:
 
 [How to Deploy](https://www.notion.so/How-to-Deploy-7fc0aac2050045a1acae93655b4d0d04)
 
