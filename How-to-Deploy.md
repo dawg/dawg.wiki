@@ -1,16 +1,18 @@
 For now, this will need to be done directly on master. Also, some of these things should be automated. Please feel free to improve.
 
-### 1. Read about semver
-DAWG uses [semver](https://semver.org/) versioning.
-- Patch: Fixing an issue
+### Prerequisites
+DAWG uses [semver](https://semver.org/) versioning. Here is how this applies:
+- patch: Fixing an issue without changing functionality.
+- minor: Adding functionality.
+- major: Removing functionality.
 
-### 2. Set the versions
+### 1. Set the versions
 Use the [npm-version](https://docs.npmjs.com/cli/version) command to bump the version in your `package.json`, make a commit with the new version number and a new tag (again with the same version number):
 ```
 npm version (patch|minor|major)
 ```
 
-### 3. Push your commits and tags
+### 2. Push your commits and tags
 Then, push the commits and tags:
 ```
 git push
