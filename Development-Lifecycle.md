@@ -10,7 +10,7 @@ Name the branch with the type of branch prepended:
 Write your code :) Not many guidelines around this, yet.
 
 ### 3. Create a pull request on Github
-Make sure it closes a GitHub issue. If there is no associated issue, create one!
+Make sure it closes a GitHub issue. If there is no associated issue, create one! Your code will be tested using GitHub actions and can only be merged after this check succeeds.
 
 ### 4. Submit for review
 Be sure to follow the template on GitHub and to assign a reviewer.
