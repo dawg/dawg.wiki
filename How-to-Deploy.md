@@ -26,4 +26,4 @@ git push --tags
 
 ## FAQ
 ### Do we have changelogs?
-Not yet, but they will be relatively simple to add to this process.
+Not yet, but it will be relatively simple to add to this process.
