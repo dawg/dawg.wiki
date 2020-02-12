@@ -42,14 +42,10 @@ Currently, there is a small unit suite available. It uses Karma (test runner), P
 npm run test:unit
 ```
 
-## Releasing
-As mentioned in the building section, releases use `GitHub Actions`. More information about this process can be found in the following link:
-
-[How to Deploy](https://www.notion.so/How-to-Deploy-7fc0aac2050045a1acae93655b4d0d04)
-
 # Required Reading
-Once you have your development environment running, It will be important to familiarize yourself with the structure of DAWG. The following is an incomplete list of the most important things to read.  
+Once you have your development environment running, It will be important to familiarize yourself with the structure of DAWG and how development occurs. The following is an incomplete list of the most important things to read.  
+[↳ Development Lifecycle](./development-lifecycle)  
+[↳ How to Deploy](./how-to-deploy)  
 [↳ Architecture](./architecture)  
 [↳ Tech](./tech)  
 [↳ RFCs](./rfcs)  
-[↳ Development Lifecycle ](./development-lifecycle)  
