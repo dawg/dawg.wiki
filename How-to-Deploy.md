@@ -3,10 +3,14 @@ We currently use [GitHub Actions](https://github.com/features/actions) to automa
 See [the current workflow file](https://github.com/dawg/vusic/blob/master/.github/workflows/build.yml) that automates this process 📁
 
 ## Prerequisites
+### Understand Semver
 DAWG uses [semver](https://semver.org/) versioning. Here is how this applies:
 - patch: Fixing an issue without changing functionality.
 - minor: Adding functionality.
 - major: Removing functionality.
+
+### Changelog
+Ensure the changelog is up to date. Each release has its own changelog file located at `changelogs/<version>-CHANGELOG.md`.
 
 ## Steps
 ### 1. Set the new version
@@ -25,5 +29,5 @@ git push --tags
 ```
 
 ## FAQ
-### Do we have changelogs?
-Not yet, but it will be relatively simple to add to this process.
+### What if the release fails?
+This normally shouldn't normally happen but if it does delete the tag from GitHub and tag a new commit with the same tag. Once this tag is pushed the release will restart!
