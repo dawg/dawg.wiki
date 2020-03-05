@@ -1,1 +1,0 @@
-We use Vue for our frontend codebase. For component files, we are currently using a mixture of [class components](https://github.com/vuejs/vue-class-component) and [composition API](https://github.com/vuejs/composition-api). For new components, the composition API should be strictly used.
