@@ -30,4 +30,4 @@ git push --tags
 
 ## FAQ
 ### What if the release fails?
-This normally shouldn't normally happen but if it does delete the tag from GitHub and tag a new commit with the same tag. Once this tag is pushed the release will restart!
+This normally shouldn't normally happen but if it does delete the tag & release from GitHub, delete the tag locally, tag your new commit with the same tag as you just deleted and then push! Once this tag reaches GitHub the release will restart!
