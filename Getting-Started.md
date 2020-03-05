@@ -16,13 +16,17 @@ Although these instructions use `npm`, `yarn` can also be used if desired.
 ## Installing Dependencies
 Install the dependencies using the following command.
 ```
-npm i  # same as "npm install"
+npm i --no-optional  # same as "npm install --no-optional"
 ```
 
-Sometimes, you may run into module mismatch errors. If this happens, run the following command:
+> NOTE: We include the `--no-optional` flag as there is a certain optional sub-dependency that cannot be built on Windows (speaker).
+
+Next, run the following command to ensure all your dependencies are built using the correct version of Node:
 ```
 npm run install-app-deps
 ```
+
+> NOTE: This command may take some time *but* it rarely needs to be run after the initial npm install.
 
 ## Development
 Application development occurs in `Electron`. To start the `Electron` application in development mode, use this command.
