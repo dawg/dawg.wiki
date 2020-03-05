@@ -1,12 +1,5 @@
 > I built DAWG from scratch having little idea what the architecture would look like. Although the code became somewhat of a monster, patterns prevailed and the ideas that you are about to read were developed. The only thing I'm 100% sure about is that the architecture can always be improved.
 
-# Important Qualities
-1. It must be easy to add new functionality to the DAW (extendability).
-1. It must be easy to modify the functionality of the DAW (modifiability).
-1. The software must be easy af to use (usability).
-1. The software must look fantastic (desirability).
-1. The UI and the audio should be optimized and performant (performance).
-
 # Core Components
 ## Audio API
 This element of the architecture is the audio API layer which, as the name suggests, deals with lots of the core audio functionality of the DAW. I good introduction to audio processing can be found in the Mozilla web docs.
