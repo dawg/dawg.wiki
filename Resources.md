@@ -1,0 +1,3 @@
+- https://github.com/ramirezd42/node-audio
+- https://github.com/ramirezd42/vst-js
+- https://github.com/ramirezd42/schmix
