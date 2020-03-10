@@ -1,4 +1,4 @@
-![DAWG Image](https://camo.githubusercontent.com/9799b5dc1c440b26b15bebc220954e121b90787d/68747470733a2f2f692e6962622e636f2f715252565277682f696d6167652e706e67)
+![DAWG Image](https://i.ibb.co/gF2Hc4Z/Screen-Shot-2020-03-10-at-2-40-51-PM.png)
 > Welcome to the DAWG documentation 🤘
 
 # Quick Links
