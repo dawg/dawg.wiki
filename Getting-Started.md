@@ -52,4 +52,3 @@ Once you have your development environment running, It will be important to fami
 [↳ How to Deploy](./how-to-deploy)  
 [↳ Architecture](./architecture)  
 [↳ Tech](./tech)  
-[↳ RFCs](./rfcs)  
