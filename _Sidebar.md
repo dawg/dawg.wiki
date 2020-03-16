@@ -6,4 +6,3 @@
 [Glossary](./glossary)  
 [Architecture](./architecture)  
 [Tech](./tech)  
-[RFCs](./rfcs)  
