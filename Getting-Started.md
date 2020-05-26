@@ -48,7 +48,8 @@ npm run test:unit
 
 # Required Reading
 Once you have your development environment running, It will be important to familiarize yourself with the structure of DAWG and how development occurs. The following is an incomplete list of the most important things to read.  
+[↳ IDE Setup](./IDE-Setup)  
+[↳ Tech](./tech)  
 [↳ Development Lifecycle](./development-lifecycle)  
 [↳ How to Deploy](./how-to-deploy)  
 [↳ Architecture](./architecture)  
-[↳ Tech](./tech)  
