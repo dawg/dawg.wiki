@@ -6,4 +6,4 @@
 [Glossary](./glossary)  
 [Architecture](./architecture)  
 [Tech](./tech)  
-[IDE Setup](./IDE-Setup). 
+[IDE Setup](./IDE-Setup)  
